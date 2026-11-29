@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0b0d12">
+    <meta name="description" content="TEXTO — Ferramentas simples e gratuitas para organizar, transformar e trabalhar com textos.">
+
+    <title>TEXTO | Ferramentas para textos</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+</head>
+
+<body>
+    <header class="cabecalho">
+        <a class="marca" href="#inicio" aria-label="TEXTO — Página inicial">
+            <span class="marca-simbolo" aria-hidden="true">T</span>
+            <span>TEXTO</span>
+        </a>
+
+        <button
+            class="botao-tema"
+            id="alternar-tema"
+            type="button"
+            aria-label="Ativar tema claro"
+            title="Ativar tema claro"
+        >
+            <span id="icone-tema" aria-hidden="true">☀</span>
+            <span class="texto-tema">Tema claro</span>
+        </button>
+    </header>
+
+    <main id="inicio" class="principal">
+        <section class="apresentacao" aria-labelledby="titulo-principal">
+            <span class="etiqueta">FERRAMENTAS GRATUITAS</span>
+
+            <h1 id="titulo-principal">
+                Trabalhe com seus textos
+                <span>de maneira simples.</span>
+            </h1>
+
+            <p>
+                Organize, transforme e ajuste seus textos em poucos segundos.
+                Sem cadastro, sem complicação.
+            </p>
+        </section>
+
+        <section class="area-ferramentas" aria-label="Ferramentas de texto">
+            <div class="painel-texto">
+                <div class="titulo-painel">
+                    <label for="texto-original">Texto original</label>
+                    <span class="indicador">ENTRADA</span>
+                </div>
+
+                <textarea
+                    id="texto-original"
+                    placeholder="Digite ou cole seu texto aqui..."
+                    spellcheck="true"
+                    aria-describedby="ajuda-entrada"
+                ></textarea>
+
+                <div class="informacoes-texto">
+                    <span id="ajuda-entrada">Seu texto será processado somente nesta página.</span>
+                    <span id="contagem-original" aria-live="polite">0 palavras · 0 caracteres</span>
+                </div>
+            </div>
+
+            <section class="painel-acoes" aria-labelledby="titulo-acoes">
+                <h2 id="titulo-acoes">Ferramentas</h2>
+
+                <div class="grupo-acoes">
+                    <h3>Conversão de letras</h3>
+
+                    <div class="botoes">
+                        <button type="button" data-acao="maiusculas">MAIÚSCULAS</button>
+                        <button type="button" data-acao="minusculas">minúsculas</button>
+                        <button type="button" data-acao="iniciais">Iniciais Maiúsculas</button>
+                    </div>
+                </div>
+
+                <div class="grupo-acoes">
+                    <h3>Organização</h3>
+
+                    <div class="botoes">
+                        <button type="button" data-acao="espacos">Remover espaços duplicados</button>
+                        <button type="button" data-acao="linhas-vazias">Remover linhas vazias</button>
+                        <button type="button" data-acao="ordenar">Ordenar linhas</button>
+                        <button type="button" data-acao="duplicadas">Remover linhas duplicadas</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="painel-texto painel-resultado">
+                <div class="titulo-painel">
+                    <label for="texto-resultado">Resultado</label>
+                    <span class="indicador indicador-resultado">SAÍDA</span>
+                </div>
+
+                <textarea
+                    id="texto-resultado"
+                    placeholder="O resultado aparecerá aqui..."
+                    readonly
+                    aria-label="Resultado do processamento"
+                ></textarea>
+
+                <div class="informacoes-texto">
+                    <span id="status" role="status" aria-live="polite">
+                        Aguardando texto.
+                    </span>
+                    <span id="contagem-resultado" aria-live="polite">0 palavras · 0 caracteres</span>
+                </div>
+            </div>
+
+            <div class="acoes-finais">
+                <button type="button" class="botao-limpar" id="limpar">
+                    Limpar tudo
+                </button>
+
+                <button type="button" class="botao-copiar" id="copiar">
+                    Copiar resultado
+                </button>
+            </div>
+        </section>
+
+        <section class="aviso" aria-label="Privacidade">
+            <span aria-hidden="true">◆</span>
+            <p>
+                <strong>Privacidade e simplicidade.</strong>
+                Seus textos são processados diretamente no navegador.
+                Nenhum conteúdo é enviado ou armazenado em servidores.
+            </p>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <span>TEXTO</span>
+        <p>Ferramentas simples para facilitar o seu dia a dia.</p>
+        <small>Desenvolvido com HTML5, CSS3 e JavaScript.</small>
+    </footer>
+</body>
+</html>
