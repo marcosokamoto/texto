@@ -124,10 +124,6 @@ function converterTexto(acao, texto) {
 // Executar ferramentas em sequência
 
 function executarFerramenta(acao) {
-
-    // Se já existe um resultado, utilizar esse conteúdo.
-    // Caso contrário, utilizar o texto original.
-
     const textoAtual = possuiResultado
         ? textoResultado.value
         : textoOriginal.value;
@@ -169,7 +165,6 @@ botoesFerramentas.forEach(botao => {
 // reiniciar a sequência de operações.
 
 textoOriginal.addEventListener("input", () => {
-
     possuiResultado = false;
 
     textoResultado.value = "";
@@ -182,7 +177,6 @@ textoOriginal.addEventListener("input", () => {
 // Copiar resultado
 
 botaoCopiar.addEventListener("click", async () => {
-
     const resultado = textoResultado.value;
 
     if (!resultado) {
@@ -191,13 +185,11 @@ botaoCopiar.addEventListener("click", async () => {
     }
 
     try {
-
         await navigator.clipboard.writeText(resultado);
 
         status.textContent = "Resultado copiado com sucesso.";
 
     } catch {
-
         textoResultado.focus();
         textoResultado.select();
 
@@ -212,7 +204,6 @@ botaoCopiar.addEventListener("click", async () => {
 // Limpar os campos
 
 botaoLimpar.addEventListener("click", () => {
-
     textoOriginal.value = "";
     textoResultado.value = "";
 
@@ -230,44 +221,24 @@ botaoLimpar.addEventListener("click", () => {
 let temaAtual = "escuro";
 
 function alternarTema() {
-
     temaAtual = temaAtual === "escuro"
         ? "claro"
         : "escuro";
 
-    document.documentElement.dataset.tema =
-        temaAtual === "claro"
-            ? "claro"
-            : "escuro";
+    document.documentElement.dataset.tema = temaAtual;
 
-    if (temaAtual === "claro") {
+    const temaClaro = temaAtual === "claro";
 
-        botaoTema.setAttribute(
-            "aria-label",
-            "Ativar tema escuro"
-        );
+    botaoTema.setAttribute(
+        "aria-label",
+        temaClaro ? "Ativar tema escuro" : "Ativar tema claro"
+    );
 
-        botaoTema.title = "Ativar tema escuro";
+    botaoTema.title = temaClaro
+        ? "Ativar tema escuro"
+        : "Ativar tema claro";
 
-        iconeTema.textContent = "☾";
-
-        botaoTema.querySelector(".texto-tema").textContent =
-            "Tema escuro";
-
-    } else {
-
-        botaoTema.setAttribute(
-            "aria-label",
-            "Ativar tema claro"
-        );
-
-        botaoTema.title = "Ativar tema claro";
-
-        iconeTema.textContent = "☀";
-
-        botaoTema.querySelector(".texto-tema").textContent =
-            "Tema claro";
-    }
+    iconeTema.textContent = temaClaro ? "☾" : "☀";
 
     status.textContent = `Tema ${temaAtual} ativado.`;
 }
