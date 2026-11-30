@@ -129,14 +129,18 @@ a:focus-visible {
     font-size: 21px;
 }
 
+/* Botão compacto de tema */
+
 .botao-tema {
-    min-height: 42px;
-    padding: 8px 13px;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    padding: 0;
 
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 9px;
 
     border: 1px solid var(--borda);
     border-radius: 9px;
@@ -144,14 +148,18 @@ a:focus-visible {
     background: var(--fundo-cartao);
     color: var(--texto);
 
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 18px;
+    line-height: 1;
 
-    transition: var(--transicao);
+    transition:
+        background var(--transicao),
+        border-color var(--transicao),
+        color var(--transicao);
 }
 
 .botao-tema:hover {
     background: var(--fundo-hover);
+    border-color: var(--primaria);
 }
 
 /* Conteúdo principal */
@@ -294,14 +302,10 @@ textarea:focus {
     line-height: 1.5;
 }
 
-/* Mensagem da operação */
-
 .informacoes-texto span:first-child {
     display: block;
     width: 100%;
 }
-
-/* Contagem de palavras e caracteres */
 
 .informacoes-texto span:last-child {
     display: block;
@@ -472,11 +476,6 @@ textarea:focus {
 
     .marca {
         font-size: 19px;
-    }
-
-    .botao-tema {
-        min-height: 42px;
-        padding: 8px 10px;
     }
 
     .principal {
