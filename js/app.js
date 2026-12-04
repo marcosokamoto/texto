@@ -240,6 +240,12 @@ function alternarTema() {
 
     iconeTema.textContent = temaClaro ? "☾" : "☀";
 
+    document.querySelector('meta[name="theme-color"]')
+        ?.setAttribute(
+            "content",
+            temaClaro ? "#f5f7f8" : "#0b1014"
+        );
+
     status.textContent = `Tema ${temaAtual} ativado.`;
 }
 
