@@ -2,22 +2,28 @@
 :root {
     color-scheme: dark;
 
-    --fundo: #0b0d12;
-    --fundo-secundario: #11141c;
-    --fundo-cartao: #131722;
-    --fundo-campo: #0e1119;
-    --fundo-hover: #1c2230;
+    --fundo: #0b1014;
+    --fundo-secundario: #111a20;
+    --fundo-cartao: #17232b;
+    --fundo-campo: #111a20;
+    --fundo-hover: #1d2b34;
 
-    --primaria: #8b5cf6;
-    --primaria-hover: #a78bfa;
-    --primaria-suave: rgba(139, 92, 246, 0.13);
+    --primaria: #65d6c4;
+    --primaria-hover: #8ae4d6;
+    --primaria-suave: rgba(101, 214, 196, 0.12);
 
-    --texto: #f1f3f9;
-    --texto-secundario: #969daf;
-    --texto-fraco: #858da0;
+    --botao: #32b8a5;
+    --botao-hover: #65d6c4;
+    --botao-texto: #071411;
 
-    --borda: #252b38;
-    --sucesso: #22c55e;
+    --texto: #f1f5f7;
+    --texto-secundario: #c0cbd1;
+    --texto-fraco: #9aaab3;
+
+    --borda: #2a3942;
+    --borda-forte: #40535d;
+
+    --sucesso: #65d6c4;
 
     --largura: 900px;
     --raio: 12px;
@@ -27,22 +33,28 @@
 [data-tema="claro"] {
     color-scheme: light;
 
-    --fundo: #f5f6fa;
+    --fundo: #f5f7f8;
     --fundo-secundario: #ffffff;
     --fundo-cartao: #ffffff;
-    --fundo-campo: #f8f9fc;
-    --fundo-hover: #eff0f7;
+    --fundo-campo: #f5f7f8;
+    --fundo-hover: #e7efef;
 
-    --primaria: #7041d8;
-    --primaria-hover: #5d32bd;
-    --primaria-suave: rgba(112, 65, 216, 0.10);
+    --primaria: #087f70;
+    --primaria-hover: #066b5e;
+    --primaria-suave: rgba(8, 127, 112, 0.09);
 
-    --texto: #202230;
-    --texto-secundario: #53596a;
-    --texto-fraco: #626a7b;
+    --botao: #087f70;
+    --botao-hover: #066b5e;
+    --botao-texto: #ffffff;
 
-    --borda: #dfe2eb;
-    --sucesso: #168a45;
+    --texto: #182329;
+    --texto-secundario: #394950;
+    --texto-fraco: #52646d;
+
+    --borda: #d5dfe2;
+    --borda-forte: #b9c9ce;
+
+    --sucesso: #087f70;
 }
 
 * {
@@ -123,8 +135,8 @@ a:focus-visible {
     place-items: center;
 
     border-radius: 10px;
-    background: var(--primaria);
-    color: #ffffff;
+    background: var(--botao);
+    color: var(--botao-texto);
 
     font-size: 21px;
 }
@@ -254,7 +266,7 @@ a:focus-visible {
 
 .indicador-resultado {
     color: var(--sucesso);
-    background: rgba(34, 197, 94, 0.10);
+    background: var(--primaria-suave);
 }
 
 textarea {
@@ -396,14 +408,14 @@ textarea:focus {
 }
 
 .botao-copiar {
-    background: var(--primaria);
-    border: 1px solid var(--primaria);
-    color: #ffffff;
+    background: var(--botao);
+    border: 1px solid var(--botao);
+    color: var(--botao-texto);
 }
 
 .botao-copiar:hover {
-    background: var(--primaria-hover);
-    border-color: var(--primaria-hover);
+    background: var(--botao-hover);
+    border-color: var(--botao-hover);
 }
 
 /* Aviso de privacidade */
